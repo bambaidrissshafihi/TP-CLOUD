@@ -20,7 +20,7 @@ Une application composée de trois services, chacun dans son conteneur, décrite
 
 ### Livrables
 
-- **Compte rendu :** [`TP3/TP3.pdf`](TP3/TP3.pdf) (version Markdown : [`TP3/TP3.md`](TP3/TP3.md))
+- **Compte rendu :** [`TP4/TP3.pdf`](TP4/TP3.pdf) (version Markdown : [`TP4/TP3.md`](TP4/TP3.md))
 - **Vidéo de démonstration (15 min max) :** [LIEN-YOUTUBE](LIEN-YOUTUBE)
 - **Code :** [`TP3/docker-compose.yml`](TP3/docker-compose.yml) et [`TP3/api/`](TP3/api)
 
